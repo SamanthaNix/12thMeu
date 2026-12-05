@@ -10,35 +10,6 @@ class CfgVehicles
 		class Narrow;
 	};
 
-	// class LandVehicle;
-	// class Car: LandVehicle
-	// {
-	// 	class NewTurret;
-	// };
-	// class Car_F: Car
-	// {
-	// 	class AnimationSources;
-	// 	class Turrets
-	// 	{
-	// 		class MainTurret: NewTurret
-	// 		{
-	// 			class Components;
-	// 			class ViewGunner;
-	// 		};
-	// 	};
-	// 	class HitPoints
-	// 	{
-	// 		class HitGlass1;
-	// 		class HitGlass2;
-	// 		class HitGlass3;
-	// 		class HitGlass4;
-	// 		class HitGlass5;
-	// 		class HitGlass6;
-	// 		class HitBody;
-	// 	};
-	// 	class ViewCargo;
-	// };
-
 	//VIPER START
 	class LandVehicle;
 	class Tank: LandVehicle {
@@ -74,14 +45,14 @@ class CfgVehicles
 
 	class MBT_02_railgun_base_F: Tank_F {
 		class HitPoints: HitPoints {
-			class HitEngine;
-			class HitHull;
-			class HitLTrack;
-			class HitRTrack;
+			class HitEngine:HitEngine{};
+			class HitHull:HitHull{};
+			class HitLTrack:HitLTrack{};
+			class HitRTrack:HitRTrack{};
 		};
-		class Turrets {
-			class MainTurret:NewTurret {
-				class Turrets {
+		class Turrets:Turrets {
+			class MainTurret:MainTurret {
+				class Turrets:Turrets {
 					class CommanderOptics;
 				};
 			};

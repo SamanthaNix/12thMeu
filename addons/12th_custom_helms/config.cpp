@@ -46,6 +46,7 @@ class CfgPatches {
       "twelfth_helmCH43A_std_Butcher",
       "twelfth_helmCH43A_std_Clarke",
       "twelfth_helmCH43A_std_Coady",
+      "twelfth_helmCH43A_std_Coombe",
       "twelfth_helmCH43A_std_Deacon",
       "twelfth_helmCH43A_std_Dixie",
       "twelfth_helmCH43A_std_Don",
@@ -90,6 +91,7 @@ class CfgPatches {
       "twelfth_helmECH43A_std_Butcher_clsd",
       "twelfth_helmECH43A_std_Clarke_clsd",
       "twelfth_helmECH43A_std_Coady_clsd",
+      "twelfth_helmECH43A_std_Coombe_clsd",
       "twelfth_helmECH43A_std_Deacon_clsd",
       "twelfth_helmECH43A_std_Dixie_clsd",
       "twelfth_helmECH43A_std_Don_clsd",
@@ -97,8 +99,6 @@ class CfgPatches {
       "twelfth_helmECH43A_std_Felix_clsd",
       "twelfth_helmECH43A_std_Geoff_clsd",
       "twelfth_helmECH43A_std_Germain_clsd",
-      "twelfth_helmCH43A_std_Grant_clsd",
-      "twelfth_helmCH43A_std_Gregson_clsd",
       "twelfth_helmECH43A_std_Hathaway_clsd",
       "twelfth_helmECH43A_std_Hensworth_clsd",
       "twelfth_helmECH43A_std_Jekyll_clsd",
@@ -175,6 +175,7 @@ class CfgWeapons {
   CUSTOM_HELM_S_AV(Butcher)
   CUSTOM_HELM_S_AV(Clarke)
   CUSTOM_HELM_S_AV(Coady)
+  CUSTOM_HELM_S_AV(Coombe)
   CUSTOM_HELM_S_AV(Deacon)
   CUSTOM_HELM_S_AV(Dixie)
   CUSTOM_HELM_S_AV(Don)
@@ -289,6 +290,7 @@ class XtdGearModels {
           "Butcher",
           "Clarke",
           "Coady",
+          "Coombe",
           "Deacon",
           "Dennis",
           "Dixie",
@@ -371,6 +373,7 @@ class XtdGearInfos {
     CH_HELM_S_GI(Butcher)
     CH_HELM_S_GI(Clarke)
     CH_HELM_S_GI(Coady)
+    CH_HELM_S_GI(Coombe)
     CH_HELM_S_GI(Deacon)
     CH_HELM_S_GI(Dennis)
     CH_HELM_S_GI(Stokes)
