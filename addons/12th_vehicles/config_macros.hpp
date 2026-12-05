@@ -81,7 +81,7 @@ class TransportMagazines { \
     class _xx_twelfth_M41_IR { magazine = "twelfth_M41_IR"; count = 6; }; \
     class _xx_OPTRE_M41_Twin_HEAT_SACLOS { magazine = "OPTRE_M41_Twin_HEAT_SACLOS"; count = 3; }; \
     class _xx_OPTRE_M41_Twin_HEAT_SALH { magazine = "OPTRE_M41_Twin_HEAT_SALH"; count = 2; }; \
-    class _xx_NDS_M_6Rnd_60mm_SMOKE {magazine = "NDS_M_6Rnd_60mm_SMOKE"; count = 20; }; \
+    class _xx_avm224_M_6Rnd_60mm_SMOKE_csw {magazine = "avm224_M_6Rnd_60mm_SMOKE_csw"; count = 20; }; \
 }; \
 class TransportItems{ \
     class _xx_ACE_SpareBarrel { name = "ACE_SpareBarrel"; count = 2; }; \
